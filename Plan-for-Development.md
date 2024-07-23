@@ -4,6 +4,6 @@
 | ------------- | ------------- | ------------- | ------------- |
 | 1 | User Authentication and Account Management  | 5  |  |
 | 2 | Event Listings and Odds Management  | 5  | |
-| 3 | Bet Placement and Transaction Processing  | 7  | |
-| 4 | Live Scores and Results | 3  | Daniela Castrillón |
-| 5 | Insight/Recommendation | 3 | |
+| 3 | Bet Placement and Transaction Processing  | 7  |  |
+| 4 | Live Scores and Results | 3  |  |
+| 5 | Insight/Recommendation | 3 |  |
