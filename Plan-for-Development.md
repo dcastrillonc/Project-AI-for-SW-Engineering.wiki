@@ -1,4 +1,5 @@
 **Plan for Development**
+
 Below is a detail of which member of the group is in charge of each feature to be developed.
 
 | NO. | Features | Story Points | Name |
