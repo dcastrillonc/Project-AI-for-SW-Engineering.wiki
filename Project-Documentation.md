@@ -18,5 +18,14 @@
 The design choices made for the UI elements seek to create a visually appealing and functional experience that reflects the platform’s identity. The use of Cal Poly Green for the header background ensures a strong brand presence. Primary buttons in Saffron with Black Olive text draw attention and encourage action, while Secondary buttons in Screamin’ Green with Lavender text provide a visually distinctive option without detracting from the primary buttons. Primary text in Black Olive ensures readability and contrast across all areas. White background for the main content areas and light grey for the secondary areas create a clear visual hierarchy and make for easy reading. Finally, colors for alerts and notifications (red for errors and blue for information) ensure that these messages are easily identifiable and clearly differentiated from the rest of the content.
 
 ## Implementation details
+
+
 ## User guides and API documentation
+
+**User guides**
+
+The following link contains the project's API documentation, for this point we made use Postman.
+
+https://app.getpostman.com/join-team?invite_code=64e93049c9599d7237fd9a3aaf40fb42&target_code=dffee8906f70f4ac205c9423f451ef98
+
 ## Test results and reports
