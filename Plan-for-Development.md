@@ -4,8 +4,8 @@ Below is a detail of which member of the team is in charge of each feature to be
 
 | NO. | Features | Story Points | Name | Progress |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
-| 1 | User Authentication and Account Management  | 5  | Daniela | |
-| 2 | Event Listings and Odds Management  | 5  | Juan Pablo ||
-| 3 | Bet Placement and Transaction Processing  | 7  | Juan Esteban ||
-| 4 | Live Scores and Results | 3  |  ||
-| 5 | Insight/Recommendation | 3 |  ||
+| 1 | User Authentication and Account Management  | 5  | All the team| Finished |
+| 2 | Event Listings and Odds Management  | 5  | Juan Pablo | Finished  |
+| 3 | Bet Placement and Transaction Processing  | 7  | Juan Esteban | Finished  |
+| 4 | Live Scores and Results | 3  | Daniela | Finished |
+| 5 | Insight/Recommendation | 3 | Juan Pablo | Finished  |
