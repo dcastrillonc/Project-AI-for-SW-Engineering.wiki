@@ -1,5 +1,7 @@
 ## System Architecture
 
+![Component diagram drawio](https://github.com/user-attachments/assets/6e1518ab-36de-4207-bba2-76a9a006b19d)
+
 ## Design Decisions
 
 **Color palette**
