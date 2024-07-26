@@ -24,8 +24,8 @@ The design choices made for the UI elements seek to create a visually appealing 
 
 **User guides**
 
+**API documentation**
+
 The following link contains the project's API documentation, for this point we made use Postman.
 
 https://app.getpostman.com/join-team?invite_code=64e93049c9599d7237fd9a3aaf40fb42&target_code=dffee8906f70f4ac205c9423f451ef98
-
-## Test results and reports
