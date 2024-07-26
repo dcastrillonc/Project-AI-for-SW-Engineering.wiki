@@ -1,5 +1,22 @@
 ## System Architecture
+
 ## Design Decisions
+
+**Color palette**
+
+![image](https://github.com/user-attachments/assets/160baf36-b9df-4cfe-aec5-9eda8f1ddae5)
+
+**Usage Guidelines**
+
+- Header/Footer Background: Cal Poly Green 
+- Primary Buttons: Saffron  with Black Olive  text
+- Secondary Buttons: Screamin' Green  with Lavender  text
+- Text: Black Olive  for main text
+- Background: White for main content areas, Light Gray  for secondary areas
+- Alerts/Notifications: Red (#FF0000) for errors, Blue (#0066CC) for information
+
+The design choices made for the UI elements seek to create a visually appealing and functional experience that reflects the platform’s identity. The use of Cal Poly Green for the header background ensures a strong brand presence. Primary buttons in Saffron with Black Olive text draw attention and encourage action, while Secondary buttons in Screamin’ Green with Lavender text provide a visually distinctive option without detracting from the primary buttons. Primary text in Black Olive ensures readability and contrast across all areas. White background for the main content areas and light grey for the secondary areas create a clear visual hierarchy and make for easy reading. Finally, colors for alerts and notifications (red for errors and blue for information) ensure that these messages are easily identifiable and clearly differentiated from the rest of the content.
+
 ## Implementation details
 ## User guides and API documentation
 ## Test results and reports
