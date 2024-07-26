@@ -28,8 +28,11 @@ For the Tech stack we used Node.js with react for the frontend, python with flas
 
 **User guides**
 run the frontend with npm i then npm start
+
 run the backend with npm i then node --env-file .env server.js
+
 and the python script with pip install -r requirements.txt then python app.py
+
 example .env folders are provided for the required environment variables (Google API, Sports API, mongodb uri, etc)
 
 **API documentation**
